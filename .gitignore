@@ -1,0 +1,28 @@
+# Ignore sensitive files
+.env
+gestion-informatique/.env
+*.sql
+
+# Ignore dependency directories
+node_modules/
+gestion-informatique/node_modules/
+vendor/
+gestion-informatique/vendor/
+
+# Ignore build files
+public/build/
+gestion-informatique/public/build/
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OS files
+Thumbs.db
+.DS_Store
+
+# Ignore storage files
+storage/*.key
+gestion-informatique/storage/*.key
+/storage/pail
+gestion-informatique/storage/pail
